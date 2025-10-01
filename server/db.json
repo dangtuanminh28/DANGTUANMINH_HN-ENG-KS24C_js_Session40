@@ -1,0 +1,23 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Điện thoại",
+      "description": "Danh mục các loại điện thoại thông minh",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Điện thoại",
+      "description": "Danh mục các loại điện thoại thông\n",
+      "status": "active"
+    },
+    {
+      "name": "r",
+      "status": "active",
+      "description": "r",
+      "id": 3
+    }
+  ],
+  "products": []
+}
